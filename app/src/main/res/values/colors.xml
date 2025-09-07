@@ -1,0 +1,37 @@
+<resources>
+    <!-- Primary brand colors (Light) -->
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+
+    <!-- Secondary colors (Light) -->
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+
+    <!-- Neutral -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Backgrounds (Light) -->
+    <color name="background_light">#FDFDFD</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="text_primary_light">#000000</color>
+    <color name="text_secondary_light">#666666</color>
+
+    <!-- ================== NIGHT MODE COLORS ================== -->
+
+    <!-- Primary brand colors (Night) -->
+    <color name="purple_200_night">#BB86FC</color>
+    <color name="purple_500_night">#BB86FC</color>
+    <color name="purple_700_night">#3700B3</color>
+
+    <!-- Secondary colors (Night) -->
+    <color name="teal_200_night">#03DAC5</color>
+    <color name="teal_700_night">#03DAC5</color>
+
+    <!-- Backgrounds (Night) -->
+    <color name="background_night">#121212</color>
+    <color name="surface_night">#1E1E1E</color>
+    <color name="text_primary_night">#FFFFFF</color>
+    <color name="text_secondary_night">#BBBBBB</color>
+</resources>
